@@ -1,4 +1,4 @@
-# runIT
+# runIT HAS BEEN MOVED TO https://zip-tie.github.io/runit-project/
 
 > **`YOU can run IT`**
 
